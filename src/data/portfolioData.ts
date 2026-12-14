@@ -52,8 +52,8 @@ export const PROFILE = {
   aboutParagraph:
     'I’m Rhea Mae Espago, a Virtual Assistant based in Bacolod, Philippines, with 6+ years of experience in administrative support, scheduling, lead generation, customer service, and sales. Across remote assistant work, customer care accounts, hotel front desk operations, and clinic support, I focus on keeping schedules organized, communicating clearly with clients, and handling day-to-day details with care so teams and business owners can stay focused on their priorities.',
   email: 'rheamaeespago@gmail.com',
-  phone: '+63 952 481 5594',
-  phoneHref: 'tel:+639524815594',
+  phone: '+63 945 301 7522',
+  phoneHref: 'tel:+639453017522',
   linkedinUrl: 'https://www.linkedin.com/in/rhea-mae-espago-524740242',
   linkedinDisplay: 'linkedin.com/in/rhea-mae-espago-524740242',
 };
